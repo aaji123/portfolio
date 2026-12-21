@@ -570,9 +570,9 @@
         // A tab stays current until the next tab's chapter starts.
         const starts = [
             [document.getElementById("about"), 0],
-            [document.getElementById("skills"), 2],
-            [document.getElementById("education"), 2],
-            [document.getElementById("projects"), 1],
+            [document.getElementById("skills"), 1],
+            [document.getElementById("education"), 1],
+            [document.getElementById("projects"), 2],
             [document.getElementById("contact"), 3]
         ].filter(function (pair) { return pair[0]; });
 
